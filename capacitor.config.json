@@ -1,0 +1,6 @@
+{
+  "appId": "de.irontrack.app",
+  "appName": "IRON TRACK",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
